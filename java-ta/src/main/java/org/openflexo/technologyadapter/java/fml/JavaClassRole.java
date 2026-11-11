@@ -47,13 +47,11 @@ import org.openflexo.foundation.fml.rt.FlexoConceptInstance;
 import org.openflexo.foundation.technologyadapter.TechnologyAdapter;
 import org.openflexo.pamela.annotations.ImplementationClass;
 import org.openflexo.pamela.annotations.ModelEntity;
-import org.openflexo.pamela.annotations.XMLElement;
 import org.openflexo.technologyadapter.java.JavaTechnologyAdapter;
 import org.openflexo.technologyadapter.java.model.JavaSourceElement;
 
 @ModelEntity
 @ImplementationClass(JavaClassRole.JavaClassRoleImpl.class)
-@XMLElement
 @FML("JavaClassRole")
 public interface JavaClassRole extends FlexoRole<JavaSourceElement> {
 

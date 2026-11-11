@@ -49,7 +49,6 @@ import org.openflexo.foundation.technologyadapter.FreeModelSlot;
 import org.openflexo.pamela.PamelaMetaModelLibrary;
 import org.openflexo.pamela.annotations.ImplementationClass;
 import org.openflexo.pamela.annotations.ModelEntity;
-import org.openflexo.pamela.annotations.XMLElement;
 import org.openflexo.pamela.exceptions.ModelDefinitionException;
 import org.openflexo.technologyadapter.java.fml.JavaClassRole;
 import org.openflexo.technologyadapter.java.model.JavaPackage;
@@ -64,7 +63,6 @@ import org.openflexo.technologyadapter.java.rm.JavaPackageResource;
 @DeclareFlexoRoles({ JavaClassRole.class })
 @ModelEntity
 @ImplementationClass(JavaPackageModelSlot.JavaPackageModelSlotImpl.class)
-@XMLElement
 @FML("JavaPackageModelSlot")
 /*@FML(
 		value = "TypedDiagram",
