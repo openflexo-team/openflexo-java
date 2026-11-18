@@ -50,7 +50,7 @@ import java.util.logging.Logger;
 
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.openflexo.foundation.FlexoException;
+import org.openflexo.foundation.OpenflexoRuntimeException;
 import org.openflexo.foundation.resource.FlexoResource;
 import org.openflexo.foundation.resource.FlexoResourceCenter;
 import org.openflexo.foundation.resource.RepositoryFolder;
@@ -71,12 +71,12 @@ public class TestResourceStructure extends AbstractJavaTestCase {
 	 * Instanciate test ResourceCenter
 	 * 
 	 * @throws IOException
-	 * @throws FlexoException
+	 * @throws OpenflexoRuntimeException
 	 * @throws ResourceLoadingCancelledException
 	 */
 	@Test
 	@TestOrder(1)
-	public void testLoadTestResourceCenter() throws IOException, ResourceLoadingCancelledException, FlexoException {
+	public void testLoadTestResourceCenter() throws IOException, ResourceLoadingCancelledException, OpenflexoRuntimeException {
 		log("testLoadTestResourceCenter()");
 
 		copyJavaSourceFiles("TestResourceCenter/JavaCode");
@@ -138,7 +138,7 @@ public class TestResourceStructure extends AbstractJavaTestCase {
 
 	@Test
 	@TestOrder(2)
-	public void testFoldersVsPackageResources() throws IOException, ResourceLoadingCancelledException, FlexoException {
+	public void testFoldersVsPackageResources() throws IOException, ResourceLoadingCancelledException, OpenflexoRuntimeException {
 		log("testFoldersVsPackageResources()");
 
 		logger.info("javaPackageRepository=" + javaPackageRepository);

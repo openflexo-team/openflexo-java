@@ -50,7 +50,7 @@ import java.util.logging.Logger;
 
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.openflexo.foundation.FlexoException;
+import org.openflexo.foundation.OpenflexoRuntimeException;
 import org.openflexo.foundation.resource.FlexoResource;
 import org.openflexo.foundation.resource.FlexoResourceCenter;
 import org.openflexo.foundation.resource.ResourceLoadingCancelledException;
@@ -70,7 +70,7 @@ public class TestJavaStructure extends AbstractJavaTestCase {
 
 	@Test
 	@TestOrder(1)
-	public void testHelloWorld() throws IOException, ResourceLoadingCancelledException, FlexoException {
+	public void testHelloWorld() throws IOException, ResourceLoadingCancelledException, OpenflexoRuntimeException {
 		log("testHelloWorld()");
 
 		copyJavaSourceFiles("TestResourceCenter/JavaCode");
